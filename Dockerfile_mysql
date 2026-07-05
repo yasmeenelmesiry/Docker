@@ -1,0 +1,5 @@
+FROM mysql:8
+# Use an image with MySQL 8 already installed.
+
+COPY database.sql /docker-entrypoint-initdb.d/
+# Copy the SQL file to be imported automatically when MySQL starts for the first time.

@@ -1,0 +1,8 @@
+FROM php:8.2-apache
+# Use an image with PHP and Apache already installed.
+
+RUN docker-php-ext-install pdo pdo_mysql
+# Install PDO MySQL support for PHP.
+
+COPY . /var/www/html/
+# Copy all project files into the web server folder.
